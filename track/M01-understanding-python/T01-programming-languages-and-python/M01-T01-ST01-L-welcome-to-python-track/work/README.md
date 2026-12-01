@@ -2,15 +2,15 @@
 
 ## My Name
 
-Write your name.
+Shathya Narayanan
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+how to solve problems & fundamentals,looping,decision,funtion in pseudo code
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+easy to adapt and it is required for recent booming domains and job position
 
 ## My Career Goal
 
